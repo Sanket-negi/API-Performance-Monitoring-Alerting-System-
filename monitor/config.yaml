@@ -1,0 +1,19 @@
+poll_interval_seconds: 30
+
+apis:
+  - name: github
+    url: "https://api.github.com"
+  - name: httpbin-fast
+    url: "https://httpbin.org/get"
+  - name: httpbin-slow
+    url: "https://httpbin.org/delay/2"
+
+db:
+  host: "localhost"
+  port: 5432
+  dbname: "metricsdb"
+  user: "postgres"
+  password: "postgres"
+
+thresholds:
+  latency_ms: 1000
